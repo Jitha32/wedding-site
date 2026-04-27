@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanal &amp; Sruthy — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     MUSIC BUTTON
+     ============================================================ -->
+<div class="music-wrap">
+  <button id="musicBtn" class="music-btn" aria-label="Toggle music">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="1.8"
+         stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 18V5l12-2v13"/>
+      <circle cx="6"  cy="18" r="3"/>
+      <circle cx="18" cy="16" r="3"/>
+    </svg>
+  </button>
+</div>
+
+<audio id="bgMusic" loop preload="auto">
+  <source src="music/love-insurance-kompany-dheema-video-pradeep-ranganathan-anirudh-ravichander-vign_2FzIRstR.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- ============================================================
+     1. HERO
+     ============================================================ -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="images/ChatGPT Image Apr 26, 2026, 04_37_59 PM.png" alt="" class="hero-img">
+    <div class="hero-overlay"></div>
+    <div class="hero-overlay-bottom"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-pre">We Are Getting Married</p>
+    <div class="hero-names">
+      <span class="hero-name">Sanal</span>
+      <span class="hero-amp">&amp;</span>
+      <span class="hero-name">Sruthy</span>
+    </div>
+    <div class="hero-rule"></div>
+    <p class="hero-date">08 &middot; 05 &middot; 2026</p>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     2. COUNTDOWN
+     ============================================================ -->
+<section class="section countdown-section" id="countdown">
+  <div class="container">
+    <p class="section-eyebrow reveal">The Sacred Hour</p>
+    <h2 class="section-heading reveal">Muhurtham</h2>
+    <div class="ornament reveal">
+      <span class="ornament-line"></span>
+      <span class="ornament-dot"></span>
+      <span class="ornament-line"></span>
+    </div>
+
+    <div class="countdown-grid reveal">
+      <div class="cd-item">
+        <span class="cd-num" id="days">00</span>
+        <span class="cd-label">Days</span>
+      </div>
+      <span class="cd-sep">:</span>
+      <div class="cd-item">
+        <span class="cd-num" id="hours">00</span>
+        <span class="cd-label">Hours</span>
+      </div>
+      <span class="cd-sep">:</span>
+      <div class="cd-item">
+        <span class="cd-num" id="minutes">00</span>
+        <span class="cd-label">Minutes</span>
+      </div>
+      <span class="cd-sep">:</span>
+      <div class="cd-item">
+        <span class="cd-num" id="seconds">00</span>
+        <span class="cd-label">Seconds</span>
+      </div>
+    </div>
+
+    <div class="countdown-sub reveal">
+      <p>8th May 2026</p>
+      <p>9:00 AM – 10:00 AM</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     3. OUR JOURNEY
+     ============================================================ -->
+<section class="section journey-section" id="journey">
+  <div class="container">
+    <p class="section-eyebrow reveal">How It All Began</p>
+    <h2 class="section-heading reveal">Our Journey</h2>
+    <div class="ornament reveal">
+      <span class="ornament-line"></span>
+      <span class="ornament-dot"></span>
+      <span class="ornament-line"></span>
+    </div>
+
+    <div class="journey-grid">
+      <div class="journey-card reveal" data-idx="0">
+        <div class="journey-img">
+          <img src="images/pennukanal.jpeg" alt="Where it began">
+        </div>
+        <div class="journey-label">
+          <span class="journey-num">01</span>
+          <h3>Where It All Began</h3>
+        </div>
+      </div>
+
+      <div class="journey-card reveal" data-idx="1">
+        <div class="journey-img">
+          <img src="images/Engagement.jpeg" alt="Engagement">
+        </div>
+        <div class="journey-label">
+          <span class="journey-num">02</span>
+          <h3>Engagement</h3>
+        </div>
+      </div>
+
+      <div class="journey-card reveal" data-idx="2">
+        <div class="journey-img">
+          <img src="images/Gallery.jpeg" alt="Wedding">
+        </div>
+        <div class="journey-label">
+          <span class="journey-num">03</span>
+          <h3>Wedding</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Journey Modal -->
+<div id="jModal" class="modal" role="dialog" aria-modal="true" aria-label="Journey detail">
+  <div class="modal-box">
+    <button class="modal-close" id="jClose" aria-label="Close">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <line x1="18" y1="6"  x2="6"  y2="18"/>
+        <line x1="6"  y1="6"  x2="18" y2="18"/>
+      </svg>
+    </button>
+    <img id="jImg" src="" alt="">
+    <div class="modal-caption">
+      <p class="mn" id="jNum"></p>
+      <h2 class="mt" id="jTitle"></h2>
+      <p class="md" id="jDesc"></p>
+    </div>
+  </div>
+</div>
+
+
+<!-- ============================================================
+     4. BRIDE & GROOM
+     ============================================================ -->
+<section class="section couple-section" id="couple">
+  <div class="container">
+    <p class="section-eyebrow reveal">Together Forever</p>
+    <h2 class="section-heading reveal">Bride &amp; Groom</h2>
+    <div class="ornament reveal">
+      <span class="ornament-line"></span>
+      <span class="ornament-dot"></span>
+      <span class="ornament-line"></span>
+    </div>
+
+    <div class="couple-layout">
+
+      <!-- Groom -->
+      <div class="couple-card reveal">
+        <div class="couple-frame">
+          <div class="couple-frame-inner">
+            <img src="images/Sanal.jpeg" alt="Sanal — Groom">
+          </div>
+        </div>
+        <h3 class="couple-name">Sanal</h3>
+        <span class="couple-badge">Software Engineer</span>
+        <div class="couple-rule"></div>
+        <p class="couple-detail">
+          Son of <strong>Mr. Manikandan</strong> &amp; <strong>Mrs. Sathi Manikandan</strong>
+        </p>
+        <p class="couple-addr">Theruparambil House, Kariyannur, Thrissur</p>
+      </div>
+
+      <!-- S ♥ S Center Ornament (desktop only) -->
+      <div class="couple-center reveal">
+        <div class="couple-center-inner">
+          <div class="cc-vline-t"></div>
+          <span class="cc-letter">S</span>
+          <svg class="cc-heart" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5
+                     2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09
+                     C13.09 3.81 14.76 3 16.5 3
+                     19.58 3 22 5.42 22 8.5
+                     c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+          <span class="cc-letter">S</span>
+          <div class="cc-vline-b"></div>
+          <span class="cc-forever">Forever</span>
+        </div>
+      </div>
+
+      <!-- Mobile divider (shown only on mobile) -->
+      <div class="couple-mobile-div">
+        <span class="cmd-line"></span>
+        <span class="cmd-diamond"></span>
+        <span class="cmd-line"></span>
+      </div>
+
+      <!-- Bride -->
+      <div class="couple-card reveal">
+        <div class="couple-frame">
+          <div class="couple-frame-inner">
+            <img src="images/Shruthy.jpeg" alt="Sruthy — Bride">
+          </div>
+        </div>
+        <h3 class="couple-name">Sruthy</h3>
+        <span class="couple-badge">Software Developer</span>
+        <div class="couple-rule"></div>
+        <p class="couple-detail">
+          Daughter of <strong>Mr. Sreedharan</strong> &amp; <strong>Mrs. Ajitha Sreedharan</strong>
+        </p>
+        <p class="couple-addr">Kondathodiyil House, Kuttanchery, Thrissur</p>
+      </div>
+
+    </div><!-- .couple-layout -->
+  </div>
+</section>
+
+
+<!-- ============================================================
+     5. INVITATION DETAILS / EVENTS
+     ============================================================ -->
+<section class="section events-section" id="events">
+  <div class="container">
+    <p class="section-eyebrow reveal">Join Us To Celebrate</p>
+    <h2 class="section-heading reveal">Invitation Details</h2>
+    <div class="ornament reveal">
+      <span class="ornament-line"></span>
+      <span class="ornament-dot"></span>
+      <span class="ornament-line"></span>
+    </div>
+
+    <div class="events-grid">
+
+      <!-- Temple Ceremony -->
+      <div class="event-card reveal-left">
+        <div class="event-icon-wrap">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"
+               stroke="#C9A96E" stroke-width="1.3"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <div class="event-body">
+          <span class="event-tag">Temple Ceremony</span>
+          <h3 class="event-name">Kondathodiyil Sri Rudhiramala Bhagavathi Temple</h3>
+          <div class="event-meta">
+            <div class="event-meta-row">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8"  y1="2" x2="8"  y2="6"/>
+                <line x1="3"  y1="10" x2="21" y2="10"/>
+              </svg>
+              <span>8th May 2026</span>
+            </div>
+            <div class="event-meta-row">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <span>9:00 AM – 10:00 AM</span>
+            </div>
+          </div>
+          <p class="event-sub">Thalikettu Ceremony</p>
+          <a href="https://www.google.com/maps/search/Kondathodiyil+Sri+Rudhiramala+Bhagavathi+Temple,+Kuttanchery,+Thrissur,+Kerala"
+             target="_blank" rel="noopener" class="btn-map">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.8">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            View on Map
+          </a>
+        </div>
+      </div>
+
+      <!-- Wedding Lunch -->
+      <div class="event-card reveal-left">
+        <div class="event-icon-wrap">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"
+               stroke="#C9A96E" stroke-width="1.3"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+            <line x1="6"  y1="1" x2="6"  y2="4"/>
+            <line x1="10" y1="1" x2="10" y2="4"/>
+            <line x1="14" y1="1" x2="14" y2="4"/>
+          </svg>
+        </div>
+        <div class="event-body">
+          <span class="event-tag">Wedding Lunch</span>
+          <h3 class="event-name">Pearl Regency Auditorium, Nelluvai</h3>
+          <div class="event-meta">
+            <div class="event-meta-row">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8"  y1="2" x2="8"  y2="6"/>
+                <line x1="3"  y1="10" x2="21" y2="10"/>
+              </svg>
+              <span>8th May 2026</span>
+            </div>
+            <div class="event-meta-row">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <span>From 10:00 AM onwards</span>
+            </div>
+          </div>
+          <p class="event-sub">Traditional Kerala Sadya</p>
+          <a href="https://www.google.com/maps/search/Pearl+Regency+Auditorium,+Nelluvai,+Thrissur,+Kerala"
+             target="_blank" rel="noopener" class="btn-map">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.8">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            View on Map
+          </a>
+        </div>
+      </div>
+
+      <!-- Evening Reception -->
+      <div class="event-card reveal-left">
+        <div class="event-icon-wrap">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"
+               stroke="#C9A96E" stroke-width="1.3"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67
+                     l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78
+                     l1.06 1.06L12 21.23l7.78-7.78
+                     1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </div>
+        <div class="event-body">
+          <span class="event-tag">Evening Reception</span>
+          <h3 class="event-name">Pearl Regency Auditorium, Nelluvai</h3>
+          <div class="event-meta">
+            <div class="event-meta-row">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8"  y1="2" x2="8"  y2="6"/>
+                <line x1="3"  y1="10" x2="21" y2="10"/>
+              </svg>
+              <span>8th May 2026</span>
+            </div>
+            <div class="event-meta-row">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <span>6:00 PM onwards</span>
+            </div>
+          </div>
+          <p class="event-sub">Celebrate with Family &amp; Friends</p>
+          <a href="https://www.google.com/maps/search/Pearl+Regency+Auditorium,+Nelluvai,+Thrissur,+Kerala"
+             target="_blank" rel="noopener" class="btn-map">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.8">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            View on Map
+          </a>
+        </div>
+      </div>
+
+    </div><!-- .events-grid -->
+  </div>
+</section>
+
+
+<!-- ============================================================
+     6. GALLERY
+     ============================================================ -->
+<section class="section gallery-section" id="gallery">
+  <div class="container">
+    <p class="section-eyebrow reveal">Captured Moments</p>
+    <h2 class="section-heading reveal">Gallery</h2>
+    <div class="ornament reveal">
+      <span class="ornament-line"></span>
+      <span class="ornament-dot"></span>
+      <span class="ornament-line"></span>
+    </div>
+  </div>
+
+  <div class="gallery-wrap reveal">
+    <div class="gallery-track" id="gTrack">
+      <div class="gallery-slide"><img src="images/Gallery3.jpeg"  alt="Gallery 1" draggable="false"></div>
+      <div class="gallery-slide"><img src="images/Wedding.jpeg"   alt="Gallery 2" draggable="false"></div>
+      <div class="gallery-slide"><img src="images/Gallery4.jpeg"  alt="Gallery 3" draggable="false"></div>
+      <div class="gallery-slide"><img src="images/Gallery2.jpeg"  alt="Gallery 4" draggable="false"></div>
+      <div class="gallery-slide"><img src="images/Gallery6.jpeg"  alt="Gallery 5" draggable="false"></div>
+      <div class="gallery-slide"><img src="images/Gallery7.jpeg"  alt="Gallery 6" draggable="false"></div>
+    </div>
+
+    <button class="gallery-btn gallery-prev" id="gPrev" aria-label="Previous slide">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="15 18 9 12 15 6"/>
+      </svg>
+    </button>
+    <button class="gallery-btn gallery-next" id="gNext" aria-label="Next slide">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="9 18 15 12 9 6"/>
+      </svg>
+    </button>
+
+    <div class="gallery-dots" id="gDots"></div>
+  </div>
+
+  <!-- Fade transition into welcome section — inside gallery-section -->
+  <div class="gallery-fade"></div>
+</section>
+
+
+<!-- ============================================================
+     7. WELCOME
+     ============================================================ -->
+<section class="welcome-section" id="welcome">
+  <div class="welcome-bg">
+    <img src="images/ChatGPT Image Apr 26, 2026, 04_37_59 PM.png" alt="">
+    <div class="welcome-overlay"></div>
+  </div>
+
+  <div class="welcome-particles" id="wParticles"></div>
+
+  <div class="welcome-content">
+    <p class="welcome-eyebrow reveal">With Joyful Hearts &amp; Open Arms</p>
+    <h2 class="welcome-heading reveal">Welcome</h2>
+
+    <div class="welcome-ornament reveal">
+      <span class="wo-line"></span>
+      <span class="wo-dot"></span>
+      <span class="wo-line"></span>
+    </div>
+
+    <p class="welcome-msg reveal">
+      Your presence at our wedding is the most beautiful gift you could give us.
+      As we begin this new chapter, we want you to be part of our joy,
+      our laughter, and our love.
+    </p>
+
+    <div class="welcome-names reveal">
+      <span class="welcome-name">Sanal</span>
+      <span class="welcome-amp">&amp;</span>
+      <span class="welcome-name">Sruthy</span>
+    </div>
+
+    <p class="welcome-date reveal">08 &middot; 05 &middot; 2026</p>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer-bar">
+  <p>Made with love</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
